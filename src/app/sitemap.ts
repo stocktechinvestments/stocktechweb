@@ -5,6 +5,7 @@ const PAGES = [
   "",
   "/about",
   "/mutual-funds",
+  "/mutual-fund-investment-varanasi",
   "/learn",
   "/blogs",
   "/blogs/how-to-choose-a-mutual-fund",
