@@ -8,6 +8,17 @@ export const BUSINESS = {
   email: "stocktechinvestments@gmail.com",
 };
 
+/** Authorised Person registration numbers of the owner, by exchange. */
+export const AP_NUMBERS = [
+  { exchange: "NSE", segments: "CM, F&O, CD", number: "AP0297140971" },
+  { exchange: "BSE", segments: "", number: "AP01044601123315" },
+  { exchange: "MCX", segments: "", number: "MCX/AP/146027" },
+];
+export const AP_TEXT = AP_NUMBERS.map(
+  ({ exchange, segments, number }) =>
+    `${exchange}${segments ? ` (${segments})` : ""}: ${number}`
+).join(" | ");
+
 export const BROKER = {
   name: "Motilal Oswal Financial Services Limited",
   sebi: "INZ000158836",

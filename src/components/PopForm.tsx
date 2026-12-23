@@ -26,7 +26,6 @@ export default function PopForm() {
     const services = [
         'Mutual Fund',
         'Demat Account',
-        'PMS & AIF',
         'Bond Investment',
     ];
 
