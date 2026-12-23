@@ -14,7 +14,7 @@ export default function Disclosures() {
             <p className='font-bold'>{MF_WARNING}</p>
             <p className='font-bold'>{SECURITIES_WARNING}</p>
             <p>
-                Demat and trading accounts are opened with {BROKER.name}. SEBI Registration No.: {BROKER.sebi} (stock broker), {BROKER.depository} (CDSL and NSDL). Registered office: {BROKER.address}.
+                {BUSINESS.owner} is an Authorised Person of {BROKER.name}, with whom demat and trading accounts are opened. SEBI Registration No.: {BROKER.sebi} (stock broker), {BROKER.depository} (CDSL and NSDL). Registered office: {BROKER.address}.
             </p>
             <p>
                 {BUSINESS.name} distributes mutual funds and is not a SEBI-registered investment adviser, research analyst or portfolio manager. Mutual funds are offered as regular plans, on which we receive commission from the fund houses. Returns are not guaranteed, and past performance does not show future results.{' '}

@@ -23,14 +23,15 @@ export default function Terms() {
                     {BUSINESS.name} is run by {BUSINESS.owner}, an AMFI-registered Mutual Fund Distributor ({BUSINESS.arn}), at {BUSINESS.address}.
                 </p>
                 <p className={text}>
-                    Demat and trading accounts are opened with {BROKER.name} (SEBI Registration No. {BROKER.sebi}). The account is held with them and follows their terms.
+                    {BUSINESS.owner} is also an Authorised Person of {BROKER.name} (SEBI Registration No. {BROKER.sebi}). Demat and trading accounts are opened with them. The account is held with them and follows their terms.
                 </p>
 
                 <h2 className={heading}>Demat account charges</h2>
                 <ul className={list}>
                     <li>Yearly maintenance (AMC), first year: free.</li>
                     <li>Yearly maintenance (AMC), from the second year: ₹299 or more a year, depending on the AMC plan you choose.</li>
-                    <li>Brokerage, taxes and other statutory charges apply as per the tariff sheet of {BROKER.name}. Please read it before you open the account.</li>
+                    <li>Brokerage: 0.2% for equity delivery and 0.02% for equity intraday.</li>
+                    <li>Taxes, statutory charges and charges for other segments are extra, as per the tariff sheet of {BROKER.name}. Please read it before you open the account.</li>
                 </ul>
 
                 <h2 className={heading}>Mutual funds</h2>
