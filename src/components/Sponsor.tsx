@@ -35,7 +35,7 @@ export default function Sponsor() {
                         <strong className='text-new-blue-300'>Equity Delivery :  </strong>0.20%
                     </span>
                     <span className='pl-5 block text-new-green-500'>
-                        <strong className='text-new-blue-300'>Equity Intraday :  </strong>Rs 20 0r 0.03% whichever is lower
+                        <strong className='text-new-blue-300'>Equity Intraday :  </strong>Rs 20 or 0.03% whichever is lower
                     </span>
                     <span className='pl-5 block text-new-green-500'>
                         <strong className='text-new-blue-300'>Future, Options, Commodity :  </strong>Rs 20 per executed order
