@@ -44,6 +44,9 @@ export default function Sponsor() {
                         <strong className='text-new-blue-300'>Brokerage, equity intraday :  </strong>0.02%
                     </span>
                     <span className='pl-5 block text-new-green-500'>
+                        <strong className='text-new-blue-300'>Brokerage, futures and options :  </strong>As per the tariff sheet
+                    </span>
+                    <span className='pl-5 block text-new-green-500'>
                         <strong className='text-new-blue-300'>Taxes, statutory and other charges :  </strong>Extra, as per the tariff sheet of Motilal Oswal
                     </span>
                     <p className='text-xl font-semibold text-new-blue-500 mt-5 max-w-[540px]'>
