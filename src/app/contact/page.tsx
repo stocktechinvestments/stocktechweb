@@ -1,5 +1,11 @@
+import type { Metadata } from 'next'
 import Contact from '@/components/Contact'
 import React from 'react'
+
+export const metadata: Metadata = {
+    title: 'Contact Us | StockTech Investments, Varanasi',
+    description: 'Call +91 96517 27272, email, or visit StockTech Investments at D.64/52 E-2, Madhopur, Sigra, Varanasi.',
+}
 
 export default function page() {
   return (

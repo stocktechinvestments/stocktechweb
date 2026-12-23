@@ -1,7 +1,13 @@
+import type { Metadata } from 'next'
 import Button from '@/components/Button'
 import Calculator from '@/components/Calculator'
 import Contact from '@/components/Contact'
 import React from 'react'
+
+export const metadata: Metadata = {
+    title: 'Mutual Funds in Varanasi: SIP and Lump Sum | StockTech Investments',
+    description: 'Types of mutual funds, how they work, a SIP calculator, and how to start with an AMFI-registered Mutual Fund Distributor in Varanasi.',
+}
 
 export default function page() {
     return (
@@ -202,7 +208,7 @@ function Mutual() {
 
                 </div>
                 <div className="relative lg:w-full max-md:w-full flex justify-center items-center">
-                    <img src="/assets/mutual/typ.svg" alt="hero" className='' />
+                    <img src="/assets/mutual/typ.webp" alt="" width={514} height={559} className='' />
                 </div>
             </div>
         </section>
@@ -357,7 +363,7 @@ function WhyMutual() {
                 </div>
 
                 <div className="relative h-full lg:w-full max-md:w-full flex justify-center items-center">
-                    <img src="/assets/mutual/new.png" alt="hero" />
+                    <img src="/assets/mutual/new.webp" alt="" />
                 </div>
             </div>
         </section>

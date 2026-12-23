@@ -1,7 +1,13 @@
+import type { Metadata } from 'next'
 import About from '@/components/About'
 import Button from '@/components/Button'
 import Contact from '@/components/Contact'
 import React from 'react'
+
+export const metadata: Metadata = {
+    title: 'About Us | StockTech Investments',
+    description: 'StockTech Investments, Varanasi, is led by Vinay Agrawal, with over 10 years of experience in the stock market.',
+}
 
 export default function AboutUs() {
     return (
@@ -30,7 +36,7 @@ function AboutHeader() {
 
                 </div>
                 <div className='relative z-[5] lg:w-full max-md:w-full max-md:flex justify-center items-center '>
-                    <img src="/assets/bg/about-bg.svg" alt="hero" className=' z-[5] relative' />
+                    <img src="/assets/bg/about-bg.webp" alt="" width={600} height={368} className=' z-[5] relative' />
                 </div>
             </div>
         </section>
@@ -78,7 +84,7 @@ function OurVision() {
 
                 </div>
                 <div className="relative lg:w-full max-md:w-full flex justify-center items-center">
-                    <img src="/assets/svg/vision.svg" alt="hero" />
+                    <img src="/assets/svg/vision.webp" alt="" width={416} height={350} />
                 </div>
             </div>
         </section>

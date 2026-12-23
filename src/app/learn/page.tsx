@@ -1,6 +1,12 @@
+import type { Metadata } from 'next'
 import Button from '@/components/Button'
 import Contact from '@/components/Contact'
 import React from 'react'
+
+export const metadata: Metadata = {
+    title: 'Stock Market Training in Varanasi | StockTech Investments',
+    description: 'Stock market training in Varanasi on technical analysis, options and long-term investing. Free for clients who open a demat account through us.',
+}
 
 export default function page() {
     return (

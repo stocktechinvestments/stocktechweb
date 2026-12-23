@@ -1,7 +1,13 @@
+import type { Metadata } from 'next'
 
 import Contact from '@/components/Contact'
 import Link from 'next/link'
 import React from 'react'
+
+export const metadata: Metadata = {
+    title: 'Investing Blog | StockTech Investments',
+    description: 'Simple articles on SIPs, lump sum investing and choosing a mutual fund.',
+}
 
 export default function Blog() {
     return (
@@ -50,7 +56,7 @@ function BlogSection() {
                             className="w-full relative bg-new-light-500 rounded-2xl border border-new-dark-500 overflow-hidden">
                             <div className="w-full flex flex-col gap-2">
                                 <div className='w-full p-3'>
-                                    <img src="/assets/blogs/16.png" alt="" className='h-[250px] block mx-auto' />
+                                    <img src="/assets/blogs/16.webp" alt="" className='h-[250px] block mx-auto' />
                                 </div>
 
                                 <div className='w-full px-5 py-3'>
@@ -74,7 +80,7 @@ function BlogSection() {
                             className="w-full relative bg-new-light-500 rounded-2xl border border-new-dark-500 overflow-hidden">
                             <div className="w-full flex flex-col gap-2">
                                 <div className='w-full p-3'>
-                                    <img src="/assets/blogs/17.png" alt="" className='h-[250px] block mx-auto' />
+                                    <img src="/assets/blogs/17.webp" alt="" className='h-[250px] block mx-auto' />
                                 </div>
 
                                 <div className='w-full px-5 py-3'>
@@ -97,7 +103,7 @@ function BlogSection() {
                             className="w-full relative bg-new-light-500 rounded-2xl border border-new-dark-500 overflow-hidden">
                             <div className="w-full flex flex-col gap-2">
                                 <div className='w-full p-3'>
-                                    <img src="/assets/blogs/15.png" alt="" className='h-[250px] block mx-auto' />
+                                    <img src="/assets/blogs/15.webp" alt="" className='h-[250px] block mx-auto' />
                                 </div>
 
                                 <div className='w-full px-5 py-3'>

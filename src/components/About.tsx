@@ -23,7 +23,7 @@ export default function About() {
                     </p>
                 </div>
                 <div className="relative lg:w-full max-md:w-full flex justify-center items-center">
-                    <img src="/assets/bg/img.png" alt="hero" className='' />
+                    <img src="/assets/bg/img.webp" alt="Vinay Agrawal, StockTech Investments" className='' />
                 </div>
             </div>
         </section>

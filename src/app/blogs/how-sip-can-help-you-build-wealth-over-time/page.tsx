@@ -1,6 +1,12 @@
+import type { Metadata } from 'next'
 import Button from '@/components/Button'
 import Contact from '@/components/Contact'
 import React from 'react'
+
+export const metadata: Metadata = {
+    title: 'How SIPs Work | StockTech Investments',
+    description: 'What a SIP is, how compounding and rupee cost averaging work, and the risks to know before you start.',
+}
 
 export default function page() {
     return (
@@ -21,7 +27,7 @@ function Blog() {
                     </h1>
 
                     <div className='w-full'>
-                        <img src="/assets/blogs/16.png" alt="" className='md:h-[450px] h-[350px] block mx-auto' />
+                        <img src="/assets/blogs/16.webp" alt="" className='md:h-[450px] h-[350px] block mx-auto' />
                     </div>
 
                     <div className='w-full relative flex flex-col gap-5'>

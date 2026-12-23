@@ -4,6 +4,7 @@ import React, { useEffect, useState } from 'react'
 import toast from 'react-hot-toast';
 import Loader from './Loader';
 import ConsentNote from './ConsentNote';
+import { sendGAEvent } from '@next/third-parties/google';
 import { getFormErrorMessage } from '@/lib/formError';
 
 export default function PopForm() {
@@ -58,6 +59,7 @@ export default function PopForm() {
                 })
                 .then((response) => {
                     if (response.status === 200) {
+                        sendGAEvent('event', 'generate_lead', { form_name: 'popup' });
                         setFormData({
                             name: "",
                             contactNo: "",
