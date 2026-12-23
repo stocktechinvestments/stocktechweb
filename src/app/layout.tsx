@@ -1,12 +1,8 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import SmoothScrollProvider from "./SmoothScroll";
-import Header from "@/components/Header";
-import Footer from "@/components/Footer";
 import Providers from "./NProgress";
-import TopBar from "@/components/TopBar";
 import { GoogleAnalytics } from '@next/third-parties/google'
-import Whatsapp from "@/components/Whatsapp";
 import Script from "next/script";
 
 export const metadata: Metadata = {
@@ -41,11 +37,7 @@ export default function RootLayout({
       <body>
         <Providers>
           <SmoothScrollProvider>
-            <TopBar />
-            <Header />
             {children}
-            <Whatsapp />
-            <Footer />
           </SmoothScrollProvider>
         </Providers>
         <GoogleAnalytics gaId="G-6NG8B6WM57" />
