@@ -3,6 +3,7 @@ import axios from 'axios';
 import React, { useEffect, useState } from 'react'
 import toast from 'react-hot-toast';
 import Loader from './Loader';
+import ConsentNote from './ConsentNote';
 import { getFormErrorMessage } from '@/lib/formError';
 
 export default function PopForm() {
@@ -190,6 +191,8 @@ export default function PopForm() {
                                 ))}
                             </div>
                         </div>
+
+                        <ConsentNote />
 
                         <button
                             type="submit"

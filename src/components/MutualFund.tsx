@@ -14,7 +14,7 @@ export default function MutualFund() {
 
                     </p>
                     <p className='text-xl font-medium text-new-dark-300 mt-5' style={{ lineHeight: '1.1' }}>
-                        You don&apos;t need to be an expert to invest in mutual funds. You simply choose a fund that fits your financial goals and risk comfort, and the fund manager does the rest. It&apos;s one of the most accessible, low-stress ways to enter the world of investing.
+                        You don&apos;t need to be an expert to invest in mutual funds. You simply choose a fund that fits your financial goals and risk comfort, and the fund manager does the rest. It&apos;s one of the more accessible ways to begin investing. The value of your investment can go up or down.
                     </p>
                 </div>
                 <div className="relative lg:w-full max-md:w-full flex justify-center items-center">

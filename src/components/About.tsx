@@ -10,16 +10,16 @@ export default function About() {
                         Your Trusted Guide to <strong className='text-new-green-500'>Smart Investing.</strong>
                     </h2>
                     <p className='text-xl font-medium text-new-dark-300 mt-5' style={{ lineHeight: '1' }}>
-                        At <strong>Stocktech Investments</strong>, we&apos;re more than just a stock market service — we&apos;re your partners in long-term financial growth.
+                        At <strong>StockTech Investments</strong>, we&apos;re more than just a stock market service — we&apos;re your partners in long-term financial growth.
                     </p>
                     <p className='text-xl font-medium text-new-dark-300 mt-5' style={{ lineHeight: '1' }}>
-                        The company is led by <strong>Mr. Vinay Agrawal</strong>, who has over 10 years of experience in the stock market and financial advisory, we bring deep insights and a personalized approach to every client.
+                        The company is led by <strong>Mr. Vinay Agrawal</strong>, who has over 10 years of experience in the stock market.
                     </p>
                     <p className='text-xl font-medium text-new-dark-300 mt-5' style={{ lineHeight: '1' }}>
-                        We specialize in direct equity, mutual funds, and portfolio management services — all tailored to your goals. Whether you&apos;re just starting out or seeking expert portfolio guidance, we&apos;re here to help you invest smartly and responsibly.
+                        We help you open a demat account with Motilal Oswal and invest in mutual funds. Whether you&apos;re just starting out or already investing, we&apos;re here to help you invest responsibly.
                     </p>
                     <p className='text-xl font-medium text-new-dark-300 mt-5' style={{ lineHeight: '1' }}>
-                        We don&apos;t just offer a platform to invest — we help you make smarter decisions and achieve your financial goals through <strong>direct equity, mutual funds, and portfolio management</strong> services.
+                        We don&apos;t just offer a platform to invest — we help you understand your choices in <strong>shares and mutual funds</strong>, and the risks that come with them.
                     </p>
                 </div>
                 <div className="relative lg:w-full max-md:w-full flex justify-center items-center">

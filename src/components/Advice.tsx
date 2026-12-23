@@ -19,7 +19,7 @@ export default function Advice() {
                                     Build a secure future—start SIPs and save for your family&apos;s goals.
                                     <br />
                                     <br />
-                                    No income? No problem. Begin your investment journey with small, regular contributions.
+                                    Begin with small, regular contributions from your household savings.
                                 </p>
                             </div>
                         </div>
@@ -28,7 +28,7 @@ export default function Advice() {
                                 <img src="/assets/svg/student-01.svg" alt="" style={{ height: "160px" }} />
                                 <h2 className='font-bold text-new-light-500 text-3xl text-center'>Students</h2>
                                 <p className='font-normal text-new-light-500 text-lg' style={{ lineHeight: "1.2" }}>
-                                    Start small, start early. Grow wealth over time with smart habits.
+                                    Start small, start early. Build good money habits over time.
                                     <br />
                                     <br />
                                     Learn the basics of investing, develop financial discipline, and create a strong foundation for your future.
@@ -43,7 +43,7 @@ export default function Advice() {
                                     Put your income to work with strategic, long-term investments.
                                     <br />
                                     <br />
-                                    Balance your expenses and savings with expert guidance to achieve your short-term and retirement goals.
+                                    Balance your expenses and savings to plan for your short-term and retirement goals.
                                 </p>
                             </div>
                         </div>

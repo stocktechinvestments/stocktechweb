@@ -35,7 +35,7 @@ export async function POST(req: NextRequest) {
         }
 
         const { error } = await resend.emails.send({
-            from: "Stocktech Investments <admin@stocktechinvestments.com>",
+            from: "StockTech Investments <admin@stocktechinvestments.com>",
             to: ["stocktechinvestments@gmail.com",'agrawalsales2811@gmail.com'],
             subject: "New Inquiry on Stocktech Website",
             html: `

@@ -272,11 +272,11 @@ export default function Calculator() {
                                             </span>
                                             <span
                                                 className='font-bold text-lg text-new-dark-500 '>
-                                                Final Amount : &#8377;{totalValue}
+                                                Estimated Final Amount : &#8377;{totalValue}
                                             </span>
                                             <span
                                                 className='font-bold text-lg text-new-dark-500 '>
-                                                Wealth gained : &#8377;{interestEarned}
+                                                Estimated gain : &#8377;{interestEarned}
                                             </span>
 
                                             <span className='font-bold text-md text-new-blue-500 '>
@@ -286,6 +286,9 @@ export default function Calculator() {
                                             </span>
                                         </>
                                 }
+                                <p className='text-sm text-new-dark-500 text-center max-w-md'>
+                                    Illustration only, using the return rate you enter. Actual returns can be higher or lower and are not guaranteed. Mutual Fund investments are subject to market risks, read all scheme related documents carefully.
+                                </p>
                             </div>
                         </div>
 
