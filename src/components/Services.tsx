@@ -3,6 +3,7 @@ import axios from 'axios';
 import React, { useEffect, useState } from 'react';
 import toast from 'react-hot-toast';
 import Loader from './Loader';
+import ConsentNote from './ConsentNote';
 import { getFormErrorMessage } from '@/lib/formError';
 
 export default function Services() {
@@ -27,16 +28,16 @@ export default function Services() {
                     </div>
                     <div className="relative w-full">
                         <h2 className="text-[35px] font-bold text-new-blue-300" style={{ lineHeight: '1.1' }}>
-                            Learn Stock Market free in <strong className="text-new-green-500">Varanasi.</strong>
+                            Learn the Stock Market in <strong className="text-new-green-500">Varanasi.</strong>
                         </h2>
                         <p className="text-xl font-medium text-new-dark-300 mt-5">
-                            Empower your investment strategies with our comprehensive Stock Market Training in Varanasi.
+                            Our stock market training is free for clients who open a demat account through us.
                         </p>
                         <p className="text-xl font-medium text-new-dark-300 mt-5">
-                            Our expert trainers provide hands-on guidance and practical knowledge on various aspects of the stock market, including technical analysis, fundamental analysis, and risk management.
+                            Our trainers explain technical analysis, fundamental analysis and risk management in simple terms.
                         </p>
                         <p className="text-xl font-medium text-new-dark-300 mt-5">
-                            Upgrade your skills and gain a competitive edge in the stock market with our tailored training programs. Sign up for the best Stock Market Training in Varanasi today!
+                            The sessions are for education only and are not a recommendation to buy or sell any security.
                         </p>
                         <div className="relative mt-5 w-full">
                             <button
@@ -119,7 +120,7 @@ function EnquiryForm({ closeForm }: EnquiryFormProps) {
                 <div className="w-full bg-new-green-300 rounded-2xl p-5">
                     <div className="w-full flex justify-between items-center">
                         <div className="w-[180px]">
-                            <img src="/assets/logo/logo.png" alt="StockTech Investment" />
+                            <img src="/assets/logo/logo.png" alt="StockTech Investments" />
                         </div>
                         <button
                             type="button"
@@ -166,6 +167,7 @@ function EnquiryForm({ closeForm }: EnquiryFormProps) {
                                 className="text-2xl outline-0 border-0 bg-transparent text-new-green-500 w-full"
                             />
                         </div>
+                        <ConsentNote />
                         <div className="w-full">
                             <button
                                 type="submit"

@@ -7,7 +7,7 @@ export default function Blogs() {
             <div className='w-full relative'>
                 <h2 className='text-[40px] text-center max-w-3xl mx-auto  font-bold text-new-blue-300 '
                     style={{ lineHeight: '1.1' }}>
-                    Explore the <strong className='text-new-green-500'>Latest.</strong> in Stock Market Trends, Tips & Insights
+                    Explore the <strong className='text-new-green-500'>Latest</strong> in Stock Market Trends, Tips & Insights
                 </h2>
 
                 <div className='w-full mt-12 relative'>
@@ -28,7 +28,7 @@ export default function Blogs() {
                                 </div>
                                 <div className='w-full px-5 py-1 max-h-[160px] overflow-clip '>
                                     <p className='font-normal text-new-dark-300 text-md leading-[1.2] line-clamp-4'>
-                                        When it comes to building long-term wealth, most people either delay investing or wait for the “right time.” But the truth is, the earlier you start, the better your chances of growing your money. One of the simplest and most effective ways to invest regularly and grow wealth is through a Systematic Investment Plan, also known as SIP. Let&apos;s understand how SIPs work and how they can help you reach your financial goals over time.
+                                        When it comes to building long-term wealth, most people either delay investing or wait for the “right time.” One simple way to invest regularly is a Systematic Investment Plan, also known as SIP. Let&apos;s understand how SIPs work and how they can help you reach your financial goals over time.
                                     </p>
                                 </div>
                                 <div className='w-full py-5 flex justify-end px-5'>
@@ -45,17 +45,17 @@ export default function Blogs() {
                                 </div>
 
                                 <div className='w-full px-5 py-3'>
-                                    <Link href='blogs/best-mutual-funds-to-invest-in-2025' className='block font-medium text-new-blue-300 text-lg leading-[1.1]'>
-                                        Best Mutual Funds to Invest in 2025.
+                                    <Link href='blogs/how-to-choose-a-mutual-fund' className='block font-medium text-new-blue-300 text-lg leading-[1.1]'>
+                                        How to Choose a Mutual Fund.
                                     </Link>
                                 </div>
                                 <div className='w-full px-5 py-1 max-h-[160px] overflow-clip '>
                                     <p className='font-normal text-new-dark-300 text-md leading-[1.2] line-clamp-4'>
-                                        Investing in mutual funds is one of the most reliable ways to grow your wealth over time. If you&apos;re looking to get started but feel overwhelmed by options, you&apos;re not alone. At Stocktech Investment, we&apos;re here to make mutual fund investing simple, smart, and stress-free.
+                                        With so many mutual funds to choose from, it is easy to feel overwhelmed. This guide explains the main types of funds and the questions to ask before you invest.
                                     </p>
                                 </div>
                                 <div className='w-full py-5 flex justify-end px-5'>
-                                    <Link  href='blogs/best-mutual-funds-to-invest-in-2025' className='text-new-blue-300 underline' >Read More</Link>
+                                    <Link  href='blogs/how-to-choose-a-mutual-fund' className='text-new-blue-300 underline' >Read More</Link>
                                 </div>
                             </div>
                         </div>
@@ -74,7 +74,7 @@ export default function Blogs() {
                                 </div>
                                 <div className='w-full px-5 py-1 max-h-[160px] overflow-clip '>
                                     <p className='font-normal text-new-dark-300 text-md leading-[1.2] line-clamp-4'>
-                                        If you&apos;ve ever thought about investing in mutual funds, you&apos;ve probably come across two common options: lump sum and SIP (Systematic Investment Plan). Both are smart ways to grow your money, but they work differently. So which one is right for you?
+                                        If you&apos;ve ever thought about investing in mutual funds, you&apos;ve probably come across two common options: lump sum and SIP (Systematic Investment Plan). They work differently, and each has its own risks. So which one is right for you?
                                     </p>
                                 </div>
                                 <div className='w-full py-5 flex justify-end px-5'>

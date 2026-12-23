@@ -15,7 +15,7 @@ export default function Hero() {
                     </p>
 
                     <p className='text-lg font-light text-new-dark-300 mt-5 max-w-lg '>
-                        Learn to trade smart, invest wisely, and grow your financial future with our trusted stock market services and easy-to-understand guidance.
+                        Learn how the stock market works, open a demat account and invest in mutual funds, with easy-to-understand help from our team in Varanasi.
                     </p>
 
 

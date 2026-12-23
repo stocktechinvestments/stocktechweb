@@ -68,7 +68,7 @@ export default function Header() {
                 <div className='relative max-[816px]:w-[180px] w-[230px]'>
                     <Link href='/'>
                         <Image src='/assets/logo/logo-01.png'
-                            alt='StockTech Investment'
+                            alt='StockTech Investments'
                             width={500}
                             height={200}
                             className='max-[816px]:w-[180px] h-auto w-[200px]'
@@ -83,7 +83,7 @@ export default function Header() {
                         <div className='relative hidden max-md:block mb-10 '>
                             <Link href='/'>
                                 <Image src='/assets/logo/logo.png'
-                                    alt='StockTech Investment'
+                                    alt='StockTech Investments'
                                     width={500}
                                     height={200}
                                     style={{ width: "180px", height: "auto" }}

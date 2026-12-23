@@ -10,38 +10,38 @@ export default function Sponsor() {
                 </div>
                 <div className="w-full relative">
                     <h2 className='text-[35px] font-bold text-new-blue-300' style={{ lineHeight: '1.1' }}>
-                        Open a Free <strong className='text-new-green-500'>DEMAT</strong>  Account and trade <strong className='text-new-green-500'>₹20 per order.</strong>
+                        Open a <strong className='text-new-green-500'>DEMAT</strong> Account with <strong className='text-new-green-500'>Motilal Oswal.</strong>
                     </h2>
 
 
                     <p className='text-lg font-light text-new-dark-300 mt-5 flex flex-col gap-2'>
                         <span className='flex gap-3 items-center'>
-                            <img src="/assets/svg/check.svg" alt="angelone" className='inline' />
+                            <img src="/assets/svg/check.svg" alt="" className='inline' />
                             Quick & Easy Account Opening
                         </span>
                         <span className='flex gap-3 items-center'>
-                            <img src="/assets/svg/check.svg" alt="angelone" className='inline' />
-                            Safe and Secure Platform
+                            <img src="/assets/svg/check.svg" alt="" className='inline' />
+                            First Year Maintenance Free
                         </span>
                         <span className='flex gap-3 items-center'>
-                            <img src="/assets/svg/check.svg" alt="angelone" className='inline' />
-                            Smart Tools for Smarter Trading
+                            <img src="/assets/svg/check.svg" alt="" className='inline' />
+                            Help from Our Varanasi Office
                         </span>
                     </p>
                     <p className='text-2xl font-semibold text-new-blue-500 mt-10'>
-                        Brokerage Details
+                        Account Charges
                     </p>
                     <span className='pl-5 mt-2 block text-new-green-500'>
-                        <strong className='text-new-blue-300'>Equity Delivery :  </strong>0.20%
+                        <strong className='text-new-blue-300'>Yearly maintenance (AMC), first year :  </strong>Free
                     </span>
                     <span className='pl-5 block text-new-green-500'>
-                        <strong className='text-new-blue-300'>Equity Intraday :  </strong>Rs 20 or 0.03% whichever is lower
+                        <strong className='text-new-blue-300'>Yearly maintenance (AMC), from the second year :  </strong>₹299 or more a year, depending on the plan you choose
                     </span>
                     <span className='pl-5 block text-new-green-500'>
-                        <strong className='text-new-blue-300'>Future, Options, Commodity :  </strong>Rs 20 per executed order
+                        <strong className='text-new-blue-300'>Brokerage, taxes and other charges :  </strong>As per the tariff sheet of Motilal Oswal
                     </span>
                     <p className='text-xl font-semibold text-new-blue-500 mt-5 max-w-[540px]'>
-                        Start your trading journey with confidence  guided by us.
+                        Investments in securities market are subject to market risks. Read all the related documents carefully before investing.
                     </p>
 
                 </div>

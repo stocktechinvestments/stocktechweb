@@ -3,6 +3,7 @@ import axios from 'axios'
 import React, { useState } from 'react'
 import toast, { Toaster } from 'react-hot-toast'
 import Loader from './Loader'
+import ConsentNote from './ConsentNote'
 import { getFormErrorMessage } from '@/lib/formError'
 
 interface ContactData {
@@ -125,6 +126,7 @@ export default function Contact() {
                                             className='w-full border border-new-green-500 rounded-lg px-3 py-4 outline-0 text-lg text-new-green-500'
                                         ></textarea>
                                     </div>
+                                    <ConsentNote />
                                     <div className='w-full flex justify-end'>
                                         <button
                                             disabled={loading}

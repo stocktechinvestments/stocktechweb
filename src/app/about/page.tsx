@@ -21,11 +21,11 @@ function AboutHeader() {
             <div className='w-full relative flex gap-3 z-4 max-md:flex-col max-md:gap-10'>
                 <div className='relative w-full pt-3 flex flex-col justify-center'>
                     <h1 className='hero-heading text-[50px] font-bold text-new-blue-300' style={{ lineHeight: '1.1' }}>
-                        Empowering Your <span className='text-new-green-500'>Financial.</span>  Journey with Trust and Expertise
+                        Supporting Your <span className='text-new-green-500'>Financial</span> Journey with Trust and Expertise
                     </h1>
 
                     <p className='text-lg font-light text-new-dark-300 mt-5 max-w-lg '>
-                        At Stocktech Investments, we combine experience, honesty, and smart strategies to help you invest with confidence and grow your wealth responsibly.
+                        At StockTech Investments, we combine experience, honesty, and clear explanations to help you invest responsibly.
                     </p>
 
                 </div>
@@ -53,7 +53,7 @@ function OurMission() {
                         Our mission is to help you take control of your financial journey with clarity, confidence, and the right guidance. Whether you&apos;re investing for the first time or planning your next move, we&apos;re here to make the process simpler and smarter for you.
                     </p>
                     <p className='text-xl font-medium text-new-dark-300 mt-5' style={{ lineHeight: '1' }}>
-                        At Stocktech Investments, it&apos;s all about understanding your goals, your concerns, and your vision for the future. We work with you closely to create investment strategies that truly fit your lifestyle — offering support at every step, reducing risks, and helping you make decisions that lead to steady, long-term growth.
+                        At StockTech Investments, it&apos;s all about understanding your goals, your concerns, and your vision for the future. We work with you closely, offer support at every step, and explain the risks so that you can make your own decisions.
                     </p>
                 </div>
             </div>
@@ -73,7 +73,7 @@ function OurVision() {
 
                     </p>
                     <p className='text-xl font-medium text-new-dark-300 mt-5' style={{ lineHeight: '1' }}>
-                        We see a future where you can achieve your financial dreams with less stress and more clarity. Whether it&apos;s saving for your child&apos;s education, buying your dream home, or retiring with peace of mind — we&apos;re here to walk that path with you. With trust, transparency, and personalized care, we aim to give you not just results, but confidence in every financial step you take.
+                        We see a future where you can achieve your financial dreams with less stress and more clarity. Whether it&apos;s saving for your child&apos;s education, buying your dream home, or retiring with peace of mind — we&apos;re here to walk that path with you. With trust, transparency, and personalized care, we aim to give you confidence in every financial step you take.
                     </p>
 
                 </div>

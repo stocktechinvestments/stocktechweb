@@ -31,6 +31,7 @@ export default function Testimonials() {
                 </div>
 
             </div>
+            <p className='mt-5 text-center text-sm text-new-dark-500'>Personal experiences of individual clients. They do not promise or indicate any return.</p>
         </section>
     )
 }
