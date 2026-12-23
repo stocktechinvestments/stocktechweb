@@ -3,6 +3,7 @@ import axios from 'axios';
 import React, { useEffect, useState } from 'react';
 import toast from 'react-hot-toast';
 import Loader from './Loader';
+import { getFormErrorMessage } from '@/lib/formError';
 
 export default function Services() {
     const [isFormOpen, setIsFormOpen] = useState<boolean>(false);
@@ -101,13 +102,12 @@ function EnquiryForm({ closeForm }: EnquiryFormProps) {
                     },
                     error: (err) => {
                         console.error('Error sending message:', err);
-                        return err.response?.data?.message || 'An error occurred while sending message.';
+                        return getFormErrorMessage(err);
                     },
                 }
             );
         } catch (error) {
             console.error('Unexpected Error:', error);
-            toast.error('Something went wrong. Try again later.');
         } finally {
             setLoading(false);
         }
