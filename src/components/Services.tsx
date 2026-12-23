@@ -4,6 +4,7 @@ import React, { useEffect, useState } from 'react';
 import toast from 'react-hot-toast';
 import Loader from './Loader';
 import ConsentNote from './ConsentNote';
+import { sendGAEvent } from '@next/third-parties/google';
 import { getFormErrorMessage } from '@/lib/formError';
 
 export default function Services() {
@@ -24,7 +25,7 @@ export default function Services() {
             <section className="relative w-full bg-new-light-500">
                 <div className="w-full relative flex gap-3 max-md:flex-col-reverse max-md:gap-10">
                     <div className="relative lg:w-full max-md:w-full flex justify-center items-center">
-                        <img src="/assets/svg/services-05.svg" alt="hero" />
+                        <img src="/assets/svg/services-05.webp" alt="" width={500} height={483} />
                     </div>
                     <div className="relative w-full">
                         <h2 className="text-[35px] font-bold text-new-blue-300" style={{ lineHeight: '1.1' }}>
@@ -97,6 +98,7 @@ function EnquiryForm({ closeForm }: EnquiryFormProps) {
                 {
                     loading: 'Sending message...',
                     success: (res) => {
+                        sendGAEvent('event', 'generate_lead', { form_name: 'training' });
                         setUserData({ name: '', email: '', contactNo: '' });
                         closeForm();
                         return res.data.message || 'Message sent successfully!';

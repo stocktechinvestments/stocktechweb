@@ -4,6 +4,7 @@ import React, { useState } from 'react'
 import toast, { Toaster } from 'react-hot-toast'
 import Loader from './Loader'
 import ConsentNote from './ConsentNote'
+import { sendGAEvent } from '@next/third-parties/google'
 import { getFormErrorMessage } from '@/lib/formError'
 
 interface ContactData {
@@ -43,6 +44,7 @@ export default function Contact() {
                 })
                 .then((response) => {
                     if (response.status === 200) {
+                        sendGAEvent('event', 'generate_lead', { form_name: 'contact' });
                         setContactData({
                             name: "",
                             email: "",

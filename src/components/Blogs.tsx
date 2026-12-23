@@ -17,7 +17,7 @@ export default function Blogs() {
                             className="w-full relative bg-new-light-500 rounded-2xl border border-new-dark-500 overflow-hidden">
                             <div className="w-full flex flex-col gap-2">
                                 <div className='w-full p-3'>
-                                    <img src="/assets/blogs/16.png" alt="" className='h-[250px] block mx-auto' />
+                                    <img src="/assets/blogs/16.webp" alt="" className='h-[250px] block mx-auto' />
                                 </div>
 
                                 <div className='w-full px-5 py-3'>
@@ -41,7 +41,7 @@ export default function Blogs() {
                             className="w-full relative bg-new-light-500 rounded-2xl border border-new-dark-500 overflow-hidden">
                             <div className="w-full flex flex-col gap-2">
                                 <div className='w-full p-3'>
-                                    <img src="/assets/blogs/17.png" alt="" className='h-[250px] block mx-auto' />
+                                    <img src="/assets/blogs/17.webp" alt="" className='h-[250px] block mx-auto' />
                                 </div>
 
                                 <div className='w-full px-5 py-3'>
@@ -64,7 +64,7 @@ export default function Blogs() {
                             className="w-full relative bg-new-light-500 rounded-2xl border border-new-dark-500 overflow-hidden">
                             <div className="w-full flex flex-col gap-2">
                                 <div className='w-full p-3'>
-                                    <img src="/assets/blogs/15.png" alt="" className='h-[250px] block mx-auto' />
+                                    <img src="/assets/blogs/15.webp" alt="" className='h-[250px] block mx-auto' />
                                 </div>
 
                                 <div className='w-full px-5 py-3'>

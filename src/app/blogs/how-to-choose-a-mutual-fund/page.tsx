@@ -31,7 +31,7 @@ function Blog() {
                     </h1>
 
                     <div className='w-full'>
-                        <img src="/assets/blogs/17.png" alt="" className='md:h-[450px] h-[350px] block mx-auto' />
+                        <img src="/assets/blogs/17.webp" alt="" className='md:h-[450px] h-[350px] block mx-auto' />
                     </div>
 
                     <div className='w-full relative flex flex-col gap-5'>
