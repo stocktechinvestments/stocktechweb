@@ -3,6 +3,7 @@ import axios from 'axios'
 import React, { useState } from 'react'
 import toast, { Toaster } from 'react-hot-toast'
 import Loader from './Loader'
+import { getFormErrorMessage } from '@/lib/formError'
 
 interface ContactData {
     name: string,
@@ -63,7 +64,7 @@ export default function Contact() {
             {
                 loading: "Sending message...",
                 success: (message) => message,
-                error: (err) => err
+                error: (err) => getFormErrorMessage(err)
             }
         );
 

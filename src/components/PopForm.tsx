@@ -3,6 +3,7 @@ import axios from 'axios';
 import React, { useEffect, useState } from 'react'
 import toast from 'react-hot-toast';
 import Loader from './Loader';
+import { getFormErrorMessage } from '@/lib/formError';
 
 export default function PopForm() {
     const [formData, setFormData] = useState({
@@ -74,13 +75,12 @@ export default function PopForm() {
                     throw error;
                 })
                 .finally(() => {
-                    setIsFormOpen(false);
                     setLoading(false);
                 }),
             {
                 loading: "Sending message...",
                 success: (message) => message,
-                error: (err) => err
+                error: (err) => getFormErrorMessage(err)
             }
         );
     };
@@ -193,6 +193,7 @@ export default function PopForm() {
 
                         <button
                             type="submit"
+                            disabled={loading}
                             className='mt-6 bg-new-blue-500 text-white px-4 py-3 rounded hover:bg-new-blue-300 transition cursor-pointer'
                         >
                             {loading ? <Loader /> : "Send"}
